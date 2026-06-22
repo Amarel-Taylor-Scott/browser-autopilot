@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "browser-autopilot"
+version = "0.1.0"
+description = "LLM browser automation with self-troubleshooting and screen recording — runs declarative plans, records the session, diagnoses failures, and auto-heals flaky steps."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Amarel Taylor Scott" }]
+keywords = ["browser-automation", "playwright", "llm", "self-healing", "screen-recording", "troubleshooting"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Testing",
+]
+dependencies = []
+
+[project.optional-dependencies]
+playwright = ["playwright>=1.40"]
+dev = ["pytest>=8.0", "ruff>=0.6"]
+
+[project.urls]
+Repository = "https://github.com/Amarel-Taylor-Scott/browser-autopilot"
+
+[project.scripts]
+browser-autopilot = "browser_autopilot.cli:main"
+
+[tool.setuptools]
+packages = ["browser_autopilot"]

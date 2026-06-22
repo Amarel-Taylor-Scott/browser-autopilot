@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.codegraph/
+.claude/
+.context.md
+.repo-manager-source.json
+.DS_Store
+.idea/
+.vscode/
+# autopilot run artifacts
+video/
+shots/
+*.webm
+run.json

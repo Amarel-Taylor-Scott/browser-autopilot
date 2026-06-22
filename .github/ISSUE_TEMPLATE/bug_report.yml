@@ -1,0 +1,16 @@
+name: Bug report
+description: Something didn't work as expected
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes: { label: What happened?, description: Include the plan/step and the run report if you can }
+    validations: { required: true }
+  - type: input
+    id: version
+    attributes: { label: browser-autopilot version (browser-autopilot version) }
+    validations: { required: true }
+  - type: dropdown
+    id: mode
+    attributes: { label: Mode, options: ["dry-run", "live (Playwright)"] }
+    validations: { required: true }

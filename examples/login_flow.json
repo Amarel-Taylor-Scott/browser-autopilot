@@ -1,0 +1,12 @@
+{
+  "title": "example login flow",
+  "steps": [
+    { "action": "goto", "target": "https://example.com", "label": "open" },
+    { "action": "fill", "target": "#email", "value": "demo@example.com", "label": "type-email" },
+    { "action": "fill", "target": "#password", "value": "hunter2", "label": "type-password" },
+    { "action": "click", "target": "button[type=submit]", "label": "submit", "timeout_ms": 8000 },
+    { "action": "wait_for", "target": "#dashboard", "label": "await-dashboard" },
+    { "action": "assert_text", "target": "h1", "value": "Dashboard", "label": "verify" },
+    { "action": "screenshot", "target": "dashboard.png", "label": "snap" }
+  ]
+}
