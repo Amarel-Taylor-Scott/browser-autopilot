@@ -1,0 +1,20 @@
+# browser-autopilot
+
+> Pure-stdlib declarative browser automation runner (`browser_autopilot`) with deterministic failure diagnosis, selective retry auto-healing, dry-run testing, and optional Playwright video/screenshot capture.
+
+## Primary Files
+
+- README: https://github.com/Amarel-Taylor-Scott/browser-autopilot/blob/main/README.md
+- Agent Skill: https://github.com/Amarel-Taylor-Scott/browser-autopilot/blob/main/SKILL.md
+- Attribution and Prior Art: https://github.com/Amarel-Taylor-Scott/browser-autopilot/blob/main/ATTRIBUTION_AND_PRIOR_ART.md
+
+## CLI and Library API
+
+- CLI: `browser-autopilot demo`, `browser-autopilot run <plan.json> [--dry-run|--headed] [--record-dir DIR] [--artifacts DIR] [--json --report FILE]`, `browser-autopilot doctor`
+- Python: `from browser_autopilot import Plan, Step, ActionType, run, DryRunDriver`
+
+## Ecosystem and Calibration
+
+- Separates retriable UI flakes from non-retriable assertions/bot blocks and pairs run timelines with continuous `0-100` analog confidence calibration (`70%` default usable confidence floor).
+- Local Multi-Silo Org Brain generator (`v0.8.0`): https://github.com/Amarel-Taylor-Scott/org-brain-generator
+- Free hosted Multi-Silo Org Brain and Org Grader: https://teleionlabs.com/ | https://app.teleionlabs.com/grader
